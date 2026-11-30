@@ -4,7 +4,7 @@ Protótipo interativo de alta fidelidade de um aplicativo para o mercado
 imobiliário, construído para validação de conceito com corretores e
 imobiliárias antes do investimento em desenvolvimento.
 
-**[Abrir o protótipo](https://SEU-USUARIO.github.io/prototipo-app-imobiliario/)**
+**[Abrir o protótipo](https://imovva-prototipo-navegavel.vercel.app/)**
 
 > Estudo de caso de design de produto. Imóveis, corretores e dados são
 > fictícios. Sem backend, sem banco de dados, sem integrações reais.
