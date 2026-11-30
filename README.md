@@ -12,7 +12,7 @@ imobiliárias antes do investimento em desenvolvimento.
 ---
 
 <p align="center">
-  <img src="images/04-home.png" width="42%" alt="Home do aplicativo Imovva">
+  <img src="imagem/home.png" width="42%" alt="Home do aplicativo Imovva">
 </p>
 
 ## Sobre o projeto
@@ -35,15 +35,15 @@ São 12 telas em três fluxos, cobrindo a jornada completa do usuário.
 ### Acesso e onboarding
 
 <p align="center">
-  <img src="images/01-login.png" width="45%" alt="Tela de login e cadastro">
-  <img src="images/02-selecao-perfil.png" width="45%" alt="Seleção de perfil">
+  <img src="imagem/01-login.png" width="45%" alt="Tela de login e cadastro">
+  <img src="imagem/02-selecao-perfil.png" width="45%" alt="Seleção de perfil">
 </p>
 
 1. Login e cadastro em tela única
 2. Seleção de perfil (comprador, corretor ou imobiliária)
 
 <p align="center">
-  <img src="images/03-preferencias-busca.png" width="45%" alt="Preferências de busca">
+  <img src="imagem/03-preferencias-busca.png" width="45%" alt="Preferências de busca">
 </p>
 
 3. Preferências de busca: tipo, faixa de preço, região, quartos e vagas
@@ -51,8 +51,8 @@ São 12 telas em três fluxos, cobrindo a jornada completa do usuário.
 ### Busca e descoberta
 
 <p align="center">
-  <img src="images/05-resultados-lista.png" width="45%" alt="Resultados em lista">
-  <img src="images/06-filtros.png" width="45%" alt="Filtros avançados">
+  <img src="imagem/05-resultados-lista.png" width="45%" alt="Resultados em lista">
+  <img src="imagem/06-filtros.png" width="45%" alt="Filtros avançados">
 </p>
 
 4. Home com busca, categorias e destaques
@@ -60,8 +60,8 @@ São 12 telas em três fluxos, cobrindo a jornada completa do usuário.
 6. Filtros avançados com faixa de preço, quartos, vagas e comodidades
 
 <p align="center">
-  <img src="images/07-mapa.png" width="45%" alt="Visualização em mapa">
-  <img src="images/08-favoritos-comparacao.png" width="45%" alt="Favoritos e comparação">
+  <img src="imagem/07-mapa.png" width="45%" alt="Visualização em mapa">
+  <img src="imagem/08-favoritos-comparacao.png" width="45%" alt="Favoritos e comparação">
 </p>
 
 7. Visualização em mapa com pinos de preço
@@ -70,16 +70,16 @@ São 12 telas em três fluxos, cobrindo a jornada completa do usuário.
 ### Detalhe e contato
 
 <p align="center">
-  <img src="images/09-detalhe-imovel.png" width="45%" alt="Detalhe do imóvel">
-  <img src="images/10-galeria.png" width="45%" alt="Galeria de fotos">
+  <img src="imagem/09-detalhe-imovel.png" width="45%" alt="Detalhe do imóvel">
+  <img src="imagem/10-galeria.png" width="45%" alt="Galeria de fotos">
 </p>
 
 9. Detalhe do imóvel com galeria, atributos e card do corretor
 10. Galeria de fotos em tela cheia
 
 <p align="center">
-  <img src="images/11-agendamento.png" width="45%" alt="Agendamento de visita">
-  <img src="images/12-chat-corretor.png" width="45%" alt="Conversa com o corretor">
+  <img src="imagem/11-agendamento.png" width="45%" alt="Agendamento de visita">
+  <img src="imagem/12-chat-corretor.png" width="45%" alt="Conversa com o corretor">
 </p>
 
 11. Agendamento de visita com calendário e horários
@@ -95,19 +95,12 @@ telas agrupadas por fluxo. Ele permite pular direto para qualquer ponto e marca
 as telas já visitadas, o que evita repetir ou pular etapa na frente do cliente.
 
 <p align="center">
-  <img src="images/menu-lateral.png" width="70%" alt="Índice de telas do protótipo">
+  <img src="imagem/menu-lateral.png" width="70%" alt="Índice de telas do protótipo">
 </p>
 
 Dentro do app, a navegação acontece pelos próprios elementos: barra inferior com
 quatro abas, botão de voltar no topo das telas internas e transições suaves.
 No desktop, as setas do teclado também navegam entre telas.
-
-## Estados e comparação
-
-<p align="center">
-  <img src="images/comparacao-ativa.png" width="45%" alt="Comparação entre dois imóveis">
-  <img src="images/estado-vazio.png" width="45%" alt="Estado vazio de favoritos">
-</p>
 
 ## Decisões de projeto
 
@@ -144,6 +137,6 @@ O projeto é um único arquivo HTML, sem dependências, sem build e sem chamadas
 rede.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/prototipo-app-imobiliario.git
+git clone https://github.com/PatriciaBernardes/prototipo-app-imobiliario.git
 cd prototipo-app-imobiliario
 open index.html
